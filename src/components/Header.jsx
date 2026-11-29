@@ -17,7 +17,6 @@ export default function Header({ theme, onToggleTheme, resume, gameOpen, onToggl
               <a href="#blender">3D</a>
               <a href="#contact">Contact</a>
             </nav>
-            <span className="header__status"><span className="dot" />Open to roles</span>
           </>
         )}
         <div className="header__tools">
